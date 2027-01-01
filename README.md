@@ -1,68 +1,79 @@
-# 🚀 Ansh Darji
-
 <div align="center">
-  
-  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00D8FF&center=true&vCenter=true&width=400&lines=AI+Engineer;Building+SendlumeAI)
-  
-  [![Profile Views](https://komarev.com/ghpvc/?username=anshdarji12&color=blueviolet&style=flat-square)](https://github.com/anshdarji12)
-  
+
+# ANSH DARJI
+
+### AI Engineer · LLM Systems · Data Engineering
+
+**I build practical AI products and the data systems behind them.**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ansh-darji)
+[![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AnshDarji12)
+
 </div>
 
 ---
 
-<img align="right" alt="Coding" width="300" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
+## What I work on
 
-### 👨‍💻 About Me
+I enjoy taking systems from a clear problem statement to a working, testable
+product. My project work spans:
 
-```yaml
-Role: AI Engineer & Developer
-Focus: LLM • RAG • Agentic AI
-Project: SendlumeAI
-Learning: Reinforcement Learning
-```
+- **Applied AI:** retrieval-augmented generation, grounded assistants,
+  agent workflows, tool integration, and evaluation.
+- **Data engineering:** event-driven pipelines, streaming features, data
+  storage, and reliable offline-to-online workflows.
+- **Backend and ML systems:** Python APIs, model serving, observability,
+  testing, and production-minded system design.
 
-### 🎯 Currently
+## Selected projects
 
-- 🤖 Building **SendlumeAI** 
-- 🧠 Learning **Reinforcement Learning**
-- 🔍 Working with **LLMs & RAG Systems**
+| Project | What it demonstrates |
+|---|---|
+| [Alumnx AI Agent](https://github.com/AnshDarji12/alumnx-ai-agent) | A grounded AI assistant with hybrid RAG, PostgreSQL/pgvector, a FastAPI backend, a Next.js client, and resume-to-job matching. |
+| [Real-Time Fraud Detection](https://github.com/AnshDarji12/Fraud-detection) | An event-driven fraud platform using Kafka, Redis, XGBoost, FastAPI, PostgreSQL, and MLflow. On its synthetic evaluation set: **0.934 PR-AUC** and **0.923 recall** at the review threshold. |
+| [Trendly Support Assistant](https://github.com/AnshDarji12/Forward-Deployed-Engineer-Project) | A LangGraph support agent with policy-grounded answers, guarded tool workflows, identity checks, escalation, and LangSmith observability. |
 
----
+## Technology
 
-## 🛠️ Tech Stack
+<div align="center">
+
+**AI & ML**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![LangChain](https://img.shields.io/badge/🦜%20LangChain-339933?style=flat-square)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square)
 
----
+**Data & backend**
 
-## 📊 GitHub Stats
+![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-<div align="center">
-  
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=anshdarji12&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshdarji12&layout=compact&theme=tokyonight&hide_border=true" />
+**Product engineering**
 
-</div>
-
----
-
-## 🌐 Connect
-
-<div align="center">
-  
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/ansh-darji)
-  [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/soyansh_612)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Pytest](https://img.shields.io/badge/Testing-pytest-0A9EDC?style=flat-square)
 
 </div>
 
+## How I approach engineering
+
+- **Ground answers in evidence.** Use retrieval, explicit source checks, and
+  clear abstention behavior where information is missing.
+- **Design for the full data path.** Keep event contracts and feature logic
+  consistent from ingestion through model decisions.
+- **Make failure visible.** Prefer typed boundaries, focused tests,
+  observability, and explicit errors over silent fallbacks.
+
 ---
 
 <div align="center">
-  
-  **Building the future with AI** 🤖✨
-  
+
+*Building useful AI and data systems—one carefully engineered layer at a time.*
+
 </div>
